@@ -4,7 +4,7 @@
 
 **Developers:**
 * **Ibrahim** (24L-3064)
-* **Hamza** (24L-0933)
+* **Hamza Tayyab** (24L-0933)
 
 ---
 
